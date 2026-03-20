@@ -1,0 +1,23 @@
+{
+  "name": "rudrarank-scraper",
+  "version": "2.0.0",
+  "description": "RudraRank exam paper scraper — SSC, UPSC, Railway, Banking, Police",
+  "main": "scraper.js",
+  "scripts": {
+    "start":   "node monitor.js",
+    "scrape":  "node scraper.js",
+    "test":    "node scraper.js --test",
+    "ssc":     "node scraper.js --ssc",
+    "upsc":    "node scraper.js --upsc",
+    "railway": "node scraper.js --railway",
+    "banking": "node scraper.js --banking",
+    "police":  "node scraper.js --police"
+  },
+  "dependencies": {
+    "axios":                "^1.6.0",
+    "cheerio":              "^1.0.0",
+    "dotenv":               "^16.4.0",
+    "fs-extra":             "^11.2.0",
+    "node-cron":            "^3.0.3"
+  }
+}
